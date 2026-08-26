@@ -45,9 +45,7 @@
         {
           "photosPermission": "Zen Camera needs access to your photo library so you can pick existing images to work with.",
           "savePhotosPermission": "Zen Camera saves your captures and AI-edited results to your photo library.",
-          "granularPermissions": [
-            "photo"
-          ]
+          "granularPermissions": ["photo"]
         }
       ]
     ]
